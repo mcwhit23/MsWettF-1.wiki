@@ -1,0 +1,9 @@
+Ex. Ch. 14, f. 166r
+
+- Word abbreviations
+- Dotting i's
+- Hyphenated words
+- Errors
+- Verses
+- Chapters
+- Addendum (red boxes)?
