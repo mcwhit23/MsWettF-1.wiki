@@ -1,0 +1,1 @@
+[https://www.e-codices.unifr.ch/en/kba/WettF0001/166r](https://www.e-codices.unifr.ch/en/kba/WettF0001/166r)
