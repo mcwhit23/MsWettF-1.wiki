@@ -7,3 +7,5 @@ Ex. Ch. 14, f. 166r
 - Verses
 - Chapters
 - Addendum (red boxes)?
+
+- Verse subdivisions: Mark as a, b, c etc.
