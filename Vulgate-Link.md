@@ -1,1 +1,0 @@
-[https://vulgate.org/ot/judges_14.htm](https://vulgate.org/ot/judges_14.htm)
