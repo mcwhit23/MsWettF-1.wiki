@@ -12,7 +12,10 @@ left hand column
 <p>10 (subdivision): Cumq(ue)</p>
 right hand column 
 <p>10 (subdivision): ve(n)issent ad-uineas oppidi apparuit catulus leonis seuus (saevus) /et/ rugiens. et occurrit eis (ei).</p>
-<p> 11 (vulgate): Inruit aut(em) Sp(iritus)c d(omi)ni in-Samson et dilac(er)auit leone(m) q((as))i hedum in-frust//r//a (con)cepere//ns//(conceperet).ni//c//h(il) om(n)ino h(abe)ns in-manu. et h(oc) p(atr)i et m(at)ri noluit indicare. 
+<p> 11 (vulgate): Inruit aut(em) Sp(iritus)c d(omi)ni in-Samson et dilac(er)auit leone(m) q((as))i hedum in-frust//r//a (con)cepere//ns//(conceperet)ni//c//h(il) om(n)ino h(abe)ns in-manu. et h(oc) p(atr)i et m(at)ri noluit indicare.</p>
+<p>12 (vulgate): Descenditq(ue) et locutus e(st) mulieri. Que placuerat occulis ei(us).</p>
+<p>13 (vulgate): Et p((os))t aliq(uot) dies reu(er)te(n)s ut accip(er)et eam. Declinauit ut uid(er)et cadauer leonis. (E)t ecce exam(en) apui(m) (apium?) in-ore leonis erat ac fauus mellis. Que(m) cu(m) su(m)psiss(et) i(n)-manibus c(o)medebat in-via. Ue(n)iensq(ue) ad-patre(m) suu(m) (e)t m(at)rem dedit eis p(ar)tem. Qui (e)t ip(s)i c(o)med(er)unt. Nec t(ame)n eis uoluit indicare. Q(uod) mel de corp(or)e leonis assu(m)pserat (adsumpserat?).</p>
+<p>14 (vulgate): Descendit itaq(ue) 
 
 
 
