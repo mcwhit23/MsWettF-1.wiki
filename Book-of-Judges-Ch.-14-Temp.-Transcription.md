@@ -26,8 +26,7 @@
 <p>21 (vulgate): Dixitq(ue) eis.</p>
 
 ## 166 verso = end of chapter 14
-
-###left hand column
+### left hand column
 
 <p>22 (subdivision): De comedente exiuit cibus. (E)t defo(r?)te eg(re)ssa e(st) dulcedo.</p>
 <p>23 (subdivision): Nec potuer(un)t p(er)-tres dies (pro)positionem soluere.</p>
